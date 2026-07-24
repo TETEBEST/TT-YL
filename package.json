@@ -17,5 +17,8 @@
     "react-dom": "latest",
     "three": "^0.185.1",
     "vite": "latest"
+  },
+  "devDependencies": {
+    "wrangler": "^4.113.0"
   }
 }
